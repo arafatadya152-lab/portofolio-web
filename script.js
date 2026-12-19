@@ -90,10 +90,10 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // 5. Proteksi Halaman & Tombol Keluar
-    const isLoginPage = window.location.pathname.includes("login.html");
+    // 5. Proteksi Halaman & Tombol Keluar (Disesuaikan ke halaman.html)
+    const isLoginPage = window.location.pathname.includes("halaman.html");
     if (!isLoginPage && localStorage.getItem("isLoggedIn") !== "true") {
-        window.location.replace("login.html");
+        window.location.replace("halaman.html");
         return;
     }
 
@@ -102,7 +102,7 @@ document.addEventListener("DOMContentLoaded", function () {
         logoutBtn.addEventListener("click", function () {
             localStorage.removeItem("isLoggedIn");
             localStorage.removeItem("currentUser");
-            window.location.replace("login.html");
+            window.location.replace("halaman.html");
         });
     }
 
