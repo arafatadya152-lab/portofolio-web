@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Masuk & Daftar - Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <button type="button" id="themeToggle" class="theme-btn floating-theme">🌙</button>
+
+    <div class="login-container">
+        <form id="loginForm">
+            <div class="login-header">
+                <h2>Selamat Datang</h2>
+                <p>Masuk dengan email dan password Anda</p>
+            </div>
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" placeholder="Masukkan password" required>
+            </div>
+            <p id="loginMessage" class="error-msg"></p>
+            <button type="submit" class="btn-primary full-width">Masuk ke Portofolio</button>
+            <p class="auth-switch">Belum punya akun? <a href="#" id="tabRegister">Daftar Akun</a></p>
+        </form>
+
+        <form id="registerForm" style="display: none;">
+            <div class="login-header">
+                <h2>Buat Akun Baru</h2>
+                <p>Daftar dengan email untuk mengakses portofolio</p>
+            </div>
+            <div class="form-group">
+                <label for="regName">Nama Lengkap</label>
+                <input type="text" id="regName" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+                <label for="regEmail">Email</label>
+                <input type="email" id="regEmail" placeholder="nama@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="regPassword">Password</label>
+                <input type="password" id="regPassword" placeholder="Minimal 5 karakter" minlength="5" required>
+            </div>
+            <p id="registerMessage" class="error-msg"></p>
+            <button type="submit" class="btn-primary full-width">Daftar Sekarang</button>
+            <p class="auth-switch">Sudah punya akun? <a href="#" id="tabLogin">Masuk</a></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
